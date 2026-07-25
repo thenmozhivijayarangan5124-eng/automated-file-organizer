@@ -1,0 +1,25 @@
+File Organizer Using Python
+
+1. Introduction
+This project is a Python-based file organizer that automatically moves files into a Documents folder.
+
+2. Objective
+The objective of this project is to organize files easily and reduce manual file management.
+
+3. Technologies Used
+- Python 3
+- OS module
+- Shutil module
+
+4. Working Process
+- The user provides a folder path.
+- The program checks the files in the folder.
+- It creates a Documents folder.
+- Files are moved into the Documents folder.
+- A success message is displayed.
+
+5. Output
+The program successfully organizes files and displays the completion message.
+
+6. Conclusion
+This project demonstrates file handling and automation using Python.
