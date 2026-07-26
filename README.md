@@ -1,8 +1,8 @@
-**INTERN ID:** CITS6902
-**FULL NAME:** Thenmozhi V
-**NO. OF WEEKS:** 4 Weeks
-**PROJECT NAME:** Automated File Organizer
-**PROJECT SCOPE:** A Python script to automatically sort and move files into a designated documents folder.
+* **INTERN ID:** CITS6902
+* **FULL NAME:** Thenmozhi V
+* **NO. OF WEEKS:** 4 Weeks
+* **PROJECT NAME:** Automated File Organizer
+* **PROJECT SCOPE:** A Python script to automatically sort and move files into a designated documents folder.
 
 ---
 
